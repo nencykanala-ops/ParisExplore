@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paris Explore | Luxury Travel Guide</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top p-3">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="text-white">PARIS</span><span style="color:var(--brand-gold)">EXPLORE</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="attractions.html">Attractions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="itinerary.html">Itinerary</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-warning rounded-pill px-4 fw-bold shadow-sm" style="background:var(--brand-gold); border:none;" data-bs-toggle="modal" data-bs-target="#bookModal">Book Now</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <div class="animate-up">
+                <h6 class="text-uppercase ls-wide mb-3" style="letter-spacing: 5px; color: var(--brand-gold)">Luxury Awaits</h6>
+                <h1 class="display-2 mb-4">Discover the City of Lights</h1>
+                <p class="lead mb-5 mx-auto" style="max-width: 600px; opacity: 0.9">Embark on a curated journey through the world's most romantic streets, historic monuments, and elite gastronomy.</p>
+                
+                <div class="row justify-content-center">
+                    <div class="col-md-8 col-lg-6">
+                        <div class="glass-search-container d-flex">
+                            <input type="text" class="form-control border-0 bg-transparent py-3 ps-4 shadow-none" placeholder="Where would you like to go?">
+                            <button class="btn btn-warning rounded-pill px-4" style="background:var(--brand-gold); border:none;">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5 bg-white">
+        <div class="container py-5 text-center">
+            <h2 class="section-title">The Paris Experience</h2>
+            <div class="row g-5 mt-4">
+                <div class="col-md-4">
+                    <div class="p-4 rounded-4 transition-card h-100" style="background:#f8fafc">
+                        <div class="mb-4" style="color:var(--brand-gold)"><i class="fa-solid fa-crown fa-3s"></i></div>
+                        <h4 class="fw-bold">Elite Guidance</h4>
+                        <p class="text-muted">Personalized tours curated by local historians and art experts.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 rounded-4 transition-card h-100" style="background:#f8fafc">
+                        <div class="mb-4" style="color:var(--brand-gold)"><i class="fa-solid fa-champagne-glasses fa-3s"></i></div>
+                        <h4 class="fw-bold">Exclusive Access</h4>
+                        <p class="text-muted">Skip the lines at the Louvre and enjoy private viewing sessions.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 rounded-4 transition-card h-100" style="background:#f8fafc">
+                        <div class="mb-4" style="color:var(--brand-gold)"><i class="fa-solid fa-bed fa-3s"></i></div>
+                        <h4 class="fw-bold">Luxury Stays</h4>
+                        <p class="text-muted">Stay in the heart of Paris with our partner 5-star boutiques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="bookModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+                <div class="modal-header bg-dark text-white p-4">
+                    <h5 class="modal-title fw-bold">Plan Your Escape</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold text-uppercase">Desired Experience</label>
+                            <select class="form-select shadow-none p-3">
+                                <option>Private Louvre Tour</option>
+                                <option>Seine Dinner Cruise</option>
+                                <option>Champagne Region Visit</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold text-uppercase">Preferred Date</label>
+                            <input type="date" class="form-control shadow-none p-3">
+                        </div>
+                        <button type="submit" class="btn w-100 py-3 mt-3 fw-bold rounded-pill text-white" style="background:var(--brand-dark)">Request Itinerary</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container text-center">
+            <div class="mb-4">
+                <a href="#" class="text-white mx-3"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                <a href="#" class="text-white mx-3"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                <a href="#" class="text-white mx-3"><i class="fa-brands fa-twitter fa-lg"></i></a>
+            </div>
+            <p class="small">&copy; 2025 Paris Explore. All Rights Reserved. Built with Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

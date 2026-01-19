@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attractions | Paris Explore</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top p-3">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="text-white">PARIS</span><span style="color:var(--brand-gold)">EXPLORE</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#attractionsNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="attractionsNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="attractions.html">Attractions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="itinerary.html">Itinerary</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-lg-5 py-4 mt-4">
+        <header class="text-center mb-5 animate-up">
+            <h1 class="display-4 fw-bold mb-3">Iconic Landmark Cards</h1>
+            <p class="text-muted mx-auto" style="max-width: 600px">Explore the architectural marvels and artistic wonders that define the Parisian landscape.</p>
+        </header>
+
+        <div class="row g-4 mb-5">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="attraction-card shadow-sm h-100">
+                    <div class="position-relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&q=80&w=800" class="w-100" alt="Eiffel Tower">
+                        <span class="badge badge-luxury position-absolute top-0 start-0 m-3 shadow">Classic</span>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="text-warning mb-2 small">
+                            <i class="fa-solid fa-star"></i> 4.9 Rating
+                        </div>
+                        <h4 class="fw-bold">Eiffel Tower</h4>
+                        <p class="text-muted small">The definitive symbol of French elegance and industrial achievement.</p>
+                        <button class="btn btn-outline-dark rounded-pill w-100 py-2 fw-bold small mt-3" data-bs-toggle="modal" data-bs-target="#bookModal">View Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="attraction-card shadow-sm h-100">
+                    <div class="position-relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&q=80&w=800" class="w-100" alt="The Louvre">
+                        <span class="badge badge-luxury position-absolute top-0 start-0 m-3 shadow">Culture</span>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="text-warning mb-2 small">
+                            <i class="fa-solid fa-star"></i> 4.8 Rating
+                        </div>
+                        <h4 class="fw-bold">The Louvre</h4>
+                        <p class="text-muted small">Explore human history across centuries in the world's grandest art palace.</p>
+                        <button class="btn btn-outline-dark rounded-pill w-100 py-2 fw-bold small mt-3" data-bs-toggle="modal" data-bs-target="#bookModal">View Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="attraction-card shadow-sm h-100">
+                    <div class="position-relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1509439581779-6298f75bf6e5?auto=format&fit=crop&q=80&w=800" class="w-100" alt="Montmartre">
+                        <span class="badge badge-luxury position-absolute top-0 start-0 m-3 shadow">Scenic</span>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="text-warning mb-2 small">
+                            <i class="fa-solid fa-star"></i> 4.7 Rating
+                        </div>
+                        <h4 class="fw-bold">Montmartre</h4>
+                        <p class="text-muted small">Wander through bohemian cobblestone streets to the majestic Sacré-Cœur.</p>
+                        <button class="btn btn-outline-dark rounded-pill w-100 py-2 fw-bold small mt-3" data-bs-toggle="modal" data-bs-target="#bookModal">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Filterable Gallery Section -->
+        <section class="mt-5 pt-lg-5">
+            <h2 class="text-center section-title">Curation Gallery</h2>
+            <div class="d-flex justify-content-center mb-5 mt-4">
+                <ul class="nav nav-pills nav-pills-luxury" id="gallery-tabs" role="tablist">
+                    <li class="nav-item">
+                        <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#cat-museum">Art Museums</button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#cat-park">Palace Parks</button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#cat-gastronomy">Fine Dining</button>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="tab-content" id="gallery-content">
+                <!-- Art Museums -->
+                <div class="tab-pane fade show active" id="cat-museum">
+                    <div class="row g-4">
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <img src="A1.avif" class="gallery-img" alt="Museum Interior 1">
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <img src="A2.avif" class="gallery-img" alt="Museum Interior 2">
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <img src="A3.avif" class="gallery-img" alt="Museum Interior 3">
+                        </div>
+                    </div>
+                </div>
+                <!-- Palace Parks -->
+                <div class="tab-pane fade" id="cat-park">
+                    <div class="row g-4">
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <img src="P1.avif" class="gallery-img" alt="Luxembourg Gardens">
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <img src="P2.avif" class="gallery-img" alt="Tuileries Garden">
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <img src="P3.avif" class="gallery-img" alt="Versailles Gardens">
+                        </div>
+                    </div>
+                </div>
+                <!-- Fine Dining -->
+                <div class="tab-pane fade" id="cat-gastronomy">
+                    <div class="row g-4">
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <img src="D1.avif" class="gallery-img" alt="Fine Dining 1">
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <img src="D2.avif" class="gallery-img" alt="Fine Dining 2">
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <img src="D3.avif" class="gallery-img" alt="Fine Dining 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="bookModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+                <div class="modal-header bg-dark text-white p-4">
+                    <h5 class="modal-title fw-bold">Plan Your Escape</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold text-uppercase">Desired Experience</label>
+                            <select class="form-select shadow-none p-3">
+                                <option>Private Louvre Tour</option>
+                                <option>Seine Dinner Cruise</option>
+                                <option>Champagne Region Visit</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn w-100 py-3 mt-3 fw-bold rounded-pill text-white" style="background:var(--brand-dark)">Request Itinerary</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container text-center">
+            <div class="mb-4">
+                <a href="#" class="text-white mx-3"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                <a href="#" class="text-white mx-3"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                <a href="#" class="text-white mx-3"><i class="fa-brands fa-twitter fa-lg"></i></a>
+            </div>
+            <p class="small">&copy; 2025 Paris Explore. All Rights Reserved. Built with Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
